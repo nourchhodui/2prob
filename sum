@@ -1,0 +1,46 @@
+Algorithm Sum
+Var
+    A, B : array
+    n, m : integer
+    i, j : integer
+    sum : integer
+    ps : boolean
+    
+Begin
+    sum ← 0
+    Read(n)
+    For i ← 0 to n-1 Do
+        Read(A[i])
+    EndFor
+
+    Read(m)
+    For i ← 0 to m-1 Do
+        Read(B[i])
+    EndFor
+
+    For i ← 0 to n-1 Do
+        ps ← false
+        For j ← 0 to m-1 Do
+            If A[i] = B[j] Then
+                ps ← true
+            EndIf
+        EndFor
+        If ps = false Then
+            sum ← sum + A[i]
+        EndIf
+    EndFor
+
+    For i ← 0 to m-1 Do
+        ps ← false
+        For j ← 0 to n-1 Do
+            If B[i] = A[j] Then
+                ps ← true
+            EndIf
+        EndFor
+        If ps = false Then
+            sum ← sum + B[i]
+        EndIf
+    EndFor
+
+    Write("Sum of distinct elements = ", sum)
+End

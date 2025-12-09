@@ -1,0 +1,9 @@
+Algorithm dot_product(v1, v2, n, ps)
+Var
+    i : integer
+Begin
+    ps ← 0
+    For i ← 0 to n-1 Do
+        ps ← ps + (v1[i] * v2[i])
+    EndFor
+End
